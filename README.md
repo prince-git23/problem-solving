@@ -148,10 +148,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/prince-git23/problem-solving/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/prince-git23/problem-solving/tree/master/0143-reorder-list) |
 | [0876-middle-of-the-linked-list](https://github.com/prince-git23/problem-solving/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/prince-git23/problem-solving/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Math
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/prince-git23/problem-solving/tree/master/0202-happy-number) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/prince-git23/problem-solving/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/prince-git23/problem-solving/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/prince-git23/problem-solving/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/prince-git23/problem-solving/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
